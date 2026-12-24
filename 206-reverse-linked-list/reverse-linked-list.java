@@ -21,7 +21,7 @@ class Solution {
 
         }
         head=prev;
-        return prev;
+        return head;
     }
     
 }
